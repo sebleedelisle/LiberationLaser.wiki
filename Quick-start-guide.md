@@ -1,4 +1,7 @@
 ## Screen layout
+  ###Menu
+  ###Icon bar
+  * 
 
 ## Views
   ### 3D
