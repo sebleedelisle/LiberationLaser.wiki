@@ -1,6 +1,8 @@
+WORK IN PROGRESS, coming soon
+
 ## Screen layout
-  ###Menu
-  ###Icon bar
+  ### Menu
+  ### Icon bar
   * 
 
 ## Views
