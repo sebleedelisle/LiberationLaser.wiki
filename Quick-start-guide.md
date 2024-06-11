@@ -2,7 +2,7 @@ WORK IN PROGRESS, coming soon
 
 ## Screen layout
 
-[Add a marked up image of the screen]
+
 
   ### Menu
   The menu is where you will find all file import / export options, and window opening and closing. You'll also find the option to authorise the computer with your subscription here.
