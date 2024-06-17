@@ -1,11 +1,15 @@
-WORK IN PROGRESS, coming soon
+WORK IN PROGRESS
+
+## APC40 MIDI controller 
+
+Although it is possible to control Liberation using the mouse and keyboard, to get the most out of it I highly recommend using an APC40 MIDI control interface (Mk 2 is best but Mk 1 also works). I realise that the APC40 have now been discontinued so will be adding support for other controllers in the future, but for now try to get hold of one if you can. 
 
 ## Screen layout
-
-
-
   ### Menu
   The menu is where you will find all file import / export options, and window opening and closing. You'll also find the option to authorise the computer with your subscription here.
+  
+  
+  
   ### Icon bar
   Common tasks can be found here, such as arming/disarming all the lasers, the global brightness, test pattern, and switching between the 3D, Canvas and Output views
   
@@ -47,15 +51,45 @@ The button icon list on the left gives you options to add a Canvas Zone, Guide I
 You can add a representation of the canvas into the 3D view - check the *3D Visualiser Settings* window for scale, position and rotation options. 
 
 ## Clips and effects
+
+
   ### Clipdeck overview
+  [Image of clipdeck]
+  
+This grid is known as the *clipdeck* and it is where all of the laser content is stored. It is designed to map directly to the 8 x 5 grid of buttons on your APC40. 
+
+#### Navigating the clipdeck. 
+You can scroll the clipdeck view using : 
+
+* Keyboard :  ← and → keys. Add CMD/CTL to scroll one full page at a time. 
+* Trackpad : Swiped
+* Mouse : if your mouse has a sideways scroll you can use that while hovered over the clip deck 
+* APC40 |scroll knob / \**** Page left/right buttons.  
+  
+[Show miniclip visualiser]
+  
+To help you get your bearings, above the clipdeck is a small grid that represents the entire clipdeck.
+      
   ### Starting and stopping clips
+  
+Press a clip button (either on screen or with the APC40) to start a clip. Press it again to stop it. When you start a clip, all other clips of the same colour will automatically stop unless you hold *shift*. 
+
+Some clips will be in *Flash mode* (by default, the red ones in group 3), in which case they will stop as soon as you release the clip button.   
+  
   ### Assigning zones
+  
+Underneath the clip buttons, you'll see the zone buttons, marked *BEAM 1* toe *BEAM 8* by default.  
+  
   ### Clip settings
   ### Global settings
 
 ## Effects
   ### Applying an effect
   ### Effect parameters
+
+##Currently selected clip
+hen you start a clip, it lights up to show that it is active. It also has a white outline around it which indicates that this is the currently *selected* clip. 
+
 
 ## Timing
   ### Tap Tempo
