@@ -11,6 +11,8 @@ Although it is possible to control Liberation using the mouse and keyboard, to g
   
   
   ### Icon bar
+  
+  ![<# alt text #>](images/Screenshot%202024-06-17%20at%2014.58.41.png "Screenshot")
   Common tasks can be found here, such as arming/disarming all the lasers, the global brightness, test pattern, and switching between the 3D, Canvas and Output views
   
 
@@ -24,7 +26,17 @@ The 3D view shows you what your lasers will look like and can be configured to m
 
   ### Output
 [Add output views, one simple and one with many output zones and masks]
+
 The output view is used to configure zones and masks for each laser. (I added a massive number on screen so you can easily see which laser you are on!) 
+
+### What is a zone?
+
+A zone is a space within a laser's output window that you can direct laser content to. The simplest type of zone is a *beam* zone, but there are also *canvas* zones and *DMX* zones. For now, we'll mostly focus on beam zones, which are used to create atmospheric beam effects through the air.  
+
+### The output view
+
+
+
 [Add image of numbered bar]
 You will see a bar at the top with a list of numbered buttons, one for each laser. Click on the numbered button to edit the laser, or cycle through each laser using the **TAB** key. 
 Pressing the "+" button will add a new laser. 
@@ -78,16 +90,27 @@ Some clips will be in *Flash mode* (by default, the red ones in group 3), in whi
   
   ### Assigning zones
   
-Underneath the clip buttons, you'll see the zone buttons, marked *BEAM 1* toe *BEAM 8* by default.  
+Underneath the clip buttons, you'll see the zone buttons, beam zones 1 to 8 by default. The zone buttons light up to indicate which zones the currently selected clip is assigned to.
+
+Two rows below the zone buttons, you'll see the X/Y flip buttons, toggle these to flip the clip in horizontally and vertically. 
+
+Note that these zone allocations and X/Y flip settings are connected to the clip itself;  they are retained next time you run that clip. They are not any kind of global setting. 
   
+Right click on a clip to edit more settings for the clip.  
+
   ### Clip settings
-  ### Global settings
+ 
+Use the *Clip Settings* panel to edit scaling, X/Y position, and the powerful zone delay system. 
+  
+  ### Global settings
+ 
+ Find the *Global Settings* panel to adjust global output settings that affect all output across all zones. 
 
 ## Effects
   ### Applying an effect
   ### Effect parameters
 
-##Currently selected clip
+### Currently selected clip
 hen you start a clip, it lights up to show that it is active. It also has a white outline around it which indicates that this is the currently *selected* clip. 
 
 
